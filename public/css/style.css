@@ -1,0 +1,50 @@
+/* General background */
+body {
+  background-color: #ffe6f9; /* light pink */
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  color: #d63384; /* darker pink text */
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #ff99cc; /* medium pink */
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #d63384; /* darker pink hover */
+}
+
+/* Buttons */
+button {
+  background-color: #ff66b2;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff3385;
+}
+
+/* Hello Kitty vibe box */
+.hello-kitty-box {
+  background-color: #fff0f6;
+  border: 2px solid #ff99cc;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(255, 153, 204, 0.5);
+}
